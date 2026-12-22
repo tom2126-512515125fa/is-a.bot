@@ -1,0 +1,12 @@
+{
+  "description": "Email forwarding for tom2126",
+  "repo": "https://github.com/tom2126-512515125fa",
+  "owner": {
+    "username": "tom2126-512515125fa",
+    "email": "humeta6651@gmail.com"
+  },
+  "record": {
+    "MX": ["mx1.forwardemail.net", "mx2.forwardemail.net"],
+    "TXT": "forward-email=1179229492@qq.com"
+  }
+}
