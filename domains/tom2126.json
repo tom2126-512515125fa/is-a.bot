@@ -5,8 +5,8 @@
     "username": "tom2126-512515125fa",
     "email": "humeta6651@gmail.com"
   },
-  "record": {
+  "records": {
     "MX": ["mx1.forwardemail.net", "mx2.forwardemail.net"],
-    "TXT": "forward-email=1179229492@qq.com"
+    "TXT": ["forward-email=1179229492@qq.com"]
   }
 }
